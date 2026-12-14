@@ -2,7 +2,7 @@
 
 ## Hi there! 👋
 
-I'm Zach, I'm a software developer with four years of professional experience in software development (and roughly nine years total as a hobbyist), and a passion for clean architecture, performance optimization, systems design, and code that balances efficiency with creativity.
+I'm Zach, I'm a software developer with over five years of software development experience, including four years developing production software in a professional team environment. I've been programming since 2017 and have a passion for clean architecture, performance optimization, systems design, and code that balances efficiency with creativity.
 
 I keep my account mostly private, but if you'd like to see a sample of what I can do, here's a project that I'm especially proud of: [Custom C# Memory Allocator Case Study](https://github.com/zachoriel/We-Have-C-At-Home).
 
