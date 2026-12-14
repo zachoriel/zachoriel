@@ -30,7 +30,8 @@ Thanks for stopping by! 🙂
 - Botanically, bananas are classified as berries, but strawberries aren't.
 - If you could fold a piece of paper 42 times, the thickness would surpass the average distance between Earth and the moon.
 - Cleopatra lived closer in time to the modern day than to the construction of the pyramids.
-- 94% of the universe's galaxies are permanently beyond our sight. The universe is constantly expanding, and moreover, the galaxies within it are also <i>accelerating</i>; most galaxies are estimated to already be receding from us faster than the speed of light. This means that the light emitted from these galaxies will never reach us, and we've effectively missed our chance to observe nearly all of the universe, simply by being billions of years too late.
+- The Republic of Texas and the Holy Roman Empire existed only 30 years apart from each other (HRE: 800 - 1806, RoT: 1836 - 1845).
+- 94% of the universe's galaxies are permanently unreachable to us. The universe is constantly expanding, and moreover, the galaxies within it are also <i>accelerating</i>; most galaxies are estimated to already be receding from us faster than the speed of light. Although their ancient light continues to reach us, light they emit today will never reach Earth, no matter how long we wait. Barring an extreme breakthrough in our fundamental understanding of physics and quantum spacetime, we have effectively missed our chance to observe nearly all of the universe as it exists today, simply by being born billions of years too late.
 
 <!--
 **zachoriel/zachoriel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
